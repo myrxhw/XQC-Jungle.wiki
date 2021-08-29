@@ -15,7 +15,7 @@ Any questions relating to Songs or DJ-ing or how to use JQBX, refer to the appro
 * You NEED Spotify Premium to make an account and use JQBX. JQBX runs on Spotify API and thus all tracks go through Spotify.
 * All genre of song are allowed.
 * A track is skipped if the majority vote "LAME" on the DOPE/LAME Meter.
-* If xQcOW joins the Room, Administrators have permission to skip your song if so Felix asks.
+* If xQcOW joins the Room, Administrators have permission to skip your song on Felix's requests.
 * All songs are tracked with LastFM. Here is link: https://www.last.fm/user/XQC_Jungle/library
 * Be respectful of others. If your song gets utterly voted "LAME". Please, hate the game and not the player.
 * If you are found trolling the Queue by playing songs that exploit or terrorize the Room you will be banned.
@@ -27,6 +27,7 @@ Any further questions regarding how JQBX works or any doubts, please refer to th
 ## DJ-ing
 * The maxiumium DJ-queue capacity is 25. If we get many listeners at a time, we may increase the capacity.
 * After a DJ-in-queue plays a song, they will be moved back to the start of the DJ-queue. If you played the wrong song or regret your play, that is THAT. 
+* JQBX is non-profit software. It has a small team of developers, and as such, it may have some issues, but please do not blame the software or the Room. It is what it is. 
 * You will be kicked out of the Queue if you have no songs in your JQBX Queue.
 * If you are AFK, you are responsible for what you queue. 
 * If your song is anything innapropriate or if you lose your position in the DJ-Queue, it is entirely YOUR discretion and we will not alter the queue in anymeans to satisfy your wishes. 
