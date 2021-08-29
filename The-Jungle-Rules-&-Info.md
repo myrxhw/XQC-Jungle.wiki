@@ -1,6 +1,7 @@
 # XQC's Jungle Rules and Details
 Total Track History:
 https://www.last.fm/user/XQC_Jungle/library
+//Tracking is currently broken...
 
 ## General Chatting Rules:
 * Follow the same Twitch TOS.
