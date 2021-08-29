@@ -9,7 +9,7 @@ https://www.last.fm/user/XQC_Jungle/library
 * Racism or hate speech is absolutely not allowed and you will get banned.
 * Be respectful of others. 
 
-Any questions relating to Songs or DJ-ing or how to use JQBX, refer to the appropriate header sections. 
+> Any questions relating to Songs or DJ-ing or how to use JQBX, refer to the appropriate header sections. 
 
 ## Songs
 * You NEED Spotify Premium to make an account and use JQBX. JQBX runs on Spotify API and thus all tracks go through Spotify.
@@ -20,7 +20,7 @@ Any questions relating to Songs or DJ-ing or how to use JQBX, refer to the appro
 * Be respectful of others. If your song gets utterly voted "LAME". Please, hate the game and not the player.
 * If you are found trolling the Queue by playing songs that exploit or terrorize the Room you will be banned.
 
-Any further questions regarding how JQBX works or any doubts, please refer to the following links:
+> Any further questions regarding how JQBX works or any doubts, please refer to the following links:
  https://www.jqbx.fm/help
  https://www.jqbx.fm/guide
 
@@ -39,4 +39,4 @@ Any further questions regarding how JQBX works or any doubts, please refer to th
 * JQBX Guide: https://www.jqbx.fm/guide
 * JQBX Help: https://www.jqbx.fm/help
 
-This is entirely fan-made. No direct relation is made with xQcOW. This is entirely for the community, if you have any questions, please mention Administrators in the Room or anywhere related. Stay safe and have fun. :)
+> This is entirely fan-made. No direct relation is made with xQcOW. This is entirely for the community, if you have any questions, please mention Administrators in the Room or anywhere related. Stay safe and have fun. :)
