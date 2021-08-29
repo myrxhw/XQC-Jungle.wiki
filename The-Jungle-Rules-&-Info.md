@@ -38,5 +38,6 @@ https://www.last.fm/user/XQC_Jungle/library
 * Twitch TOS: https://www.twitch.tv/p/en/legal/terms-of-service/
 * JQBX Guide: https://www.jqbx.fm/guide
 * JQBX Help: https://www.jqbx.fm/help
+* If you wish to support JQBX non-profit software, this is their patreon: https://www.patreon.com/jqbx
 
 > This is entirely fan-made. No direct relation is made with xQcOW. This is entirely for the community, if you have any questions, please mention Administrators in the Room or anywhere related. Stay safe and have fun. :)
