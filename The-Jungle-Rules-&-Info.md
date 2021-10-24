@@ -1,7 +1,7 @@
 # XQC's Jungle Rules and Details
 Total Track History:
 https://www.last.fm/user/XQC_Jungle/library
->//LastFM tracking for the room is currently down ;-; I am asking help from developers--soon!!!
+>//LastFM tracking for the room is UP !!!
 
 ## General Chatting Rules:
 * Follow the same Twitch TOS.
