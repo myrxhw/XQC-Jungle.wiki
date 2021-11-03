@@ -29,7 +29,7 @@ https://www.last.fm/user/XQC_Jungle/library
 ## DJ-ing
 * The maxiumium DJ-queue capacity is 25. If we get many listeners at a time, we may increase the capacity.
 * After a DJ-in-queue plays a song, they will be moved back to the start of the DJ-queue. If you played the wrong song or regret your play, that is THAT. 
-* JQBX is non-profit software. It has a small team of developers, and as such, it may have some issues, but please do not blame the software or the Room. It is what it is. 
+* JQBX is non-profit software. It has a small team of developers, and as such, it may have some issues playing your song, but please do not blame the software or the Room. It is what it is. 
 * You will be kicked out of the Queue if you have no songs in your JQBX Queue.
 * If you are AFK, you are responsible for what you queue. 
 * If your song is anything innapropriate or if you lose your position in the DJ-Queue, it is entirely YOUR discretion and we will not alter the queue in anymeans to satisfy your wishes. 
