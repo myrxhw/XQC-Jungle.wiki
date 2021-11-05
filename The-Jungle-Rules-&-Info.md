@@ -1,5 +1,5 @@
 EVERY WEEK TUNE IN FRIDAY 1900 EST FOR PLAYLIST TOPIC PLAY!!! JOIN OUR DISCORD FOR NOTIFS & UPDATES! : [https://discord.gg/T8mTUBYyxu](https://discord.gg/T8mTUBYyxu)
-# XQC's Jungle Rules and Details
+# The Jungle Rules and Details
 Total Track History:
 https://www.last.fm/user/XQC_Jungle/library
 >//LastFM tracking for the room is UP !!!
