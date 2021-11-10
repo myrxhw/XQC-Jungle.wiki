@@ -1,7 +1,7 @@
 EVERY WEEK TUNE IN FRIDAY 1900 EST FOR PLAYLIST TOPIC PLAY!!! JOIN OUR DISCORD FOR NOTIFS & UPDATES! : [https://discord.gg/T8mTUBYyxu](https://discord.gg/T8mTUBYyxu)
 # The Jungle Rules and Details
 Bot Commands: https://phenakist.com/bots/commands.html
-Total Track History:
+<br />Total Track History:
 https://www.last.fm/user/XQC_Jungle/library
 >//LastFM tracking for the room is UP !!!
 
