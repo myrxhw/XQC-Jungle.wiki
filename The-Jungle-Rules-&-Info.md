@@ -3,6 +3,7 @@ EVERY WEEK TUNE IN FRIDAY 1900 EST FOR PLAYLIST TOPIC PLAY!!! JOIN OUR DISCORD F
 Total Track History:
 https://www.last.fm/user/XQC_Jungle/library
 >//LastFM tracking for the room is UP !!!
+Bot Commands: https://phenakist.com/bots/commands.html
 
 ## General Chatting Rules:
 * Follow the same Twitch TOS.
