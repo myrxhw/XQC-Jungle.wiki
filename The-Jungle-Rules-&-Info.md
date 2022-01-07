@@ -1,4 +1,4 @@
-EVERY WEEK TUNE IN FRIDAY 1900 EST FOR PLAYLIST TOPIC PLAY!!! JOIN OUR DISCORD FOR NOTIFS & UPDATES! : [https://discord.gg/T8mTUBYyxu](https://discord.gg/T8mTUBYyxu)
+EVERY WEEK WE'LL TRY TO HOST SESSIONS!!! JOIN OUR DISCORD FOR NOTIFS & UPDATES! : [https://discord.gg/T8mTUBYyxu](https://discord.gg/T8mTUBYyxu)
 # The Jungle Rules and Details
 Bot Commands: https://phenakist.com/bots/commands.html
 <br />
