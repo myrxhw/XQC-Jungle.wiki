@@ -1,4 +1,4 @@
-How it works: Every week we have a topic... for example the writing of this, NO TOPIC! There is a queue decided by join order, you are to prepare 15 tracks!    
+**How it works:** Every week we have a topic... for example the writing of this, NO TOPIC! There is a queue decided by join order, you are to prepare 15 tracks!    
 
 EVERY WEEK WE'LL TRY TO HOST SESSIONS!!! JOIN OUR DISCORD FOR NOTIFS & UPDATES! : [https://discord.gg/T8mTUBYyxu](https://discord.gg/T8mTUBYyxu)
 # The Jungle Rules and Details
