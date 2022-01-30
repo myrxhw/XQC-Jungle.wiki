@@ -20,7 +20,7 @@ https://www.last.fm/user/XQC_Jungle/library
 * You NEED Spotify Premium to make an account and use JQBX. JQBX runs on Spotify API and thus all tracks go through Spotify.
 * All genre of song are allowed.
 * A track is skipped if the majority vote "LAME" on the DOPE/LAME Meter.
-* If xQcOW (if he ever join ;-; . . . np) joins the Room, Administrators have permission to skip your song on Felix's requests.
+* If xQcOW (if ever happens ;-; . . . np) joins the Room, Administrators have permission to skip your song on Felix's requests.
 * All songs are tracked with LastFM. Here is link: https://www.last.fm/user/XQC_Jungle/library
 * Be respectful of others. If your song gets utterly voted "LAME". Please, hate the game and not the player.
 * If you are found trolling the Queue by playing songs that exploit or terrorize the Room you will be banned.
